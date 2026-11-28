@@ -1,0 +1,16 @@
+{
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1 Score": 1.0,
+    "Training Samples": 800,
+    "Testing Samples": 200,
+    "Total Samples": 1000,
+    "Classes": [
+        "Fist",
+        "Open_Palm",
+        "Pointing_Up",
+        "Thumbs_Up",
+        "Victory"
+    ]
+}
